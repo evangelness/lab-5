@@ -1,0 +1,10 @@
+numbers = input("введіть унікальні цілі чиса:")
+num_spl = numbers.split()
+num_map = map(int,num_spl)
+num_list = list(num_map)
+min_val = min(num_list)
+max_val = max(num_list)
+min_index = num_list.index(min_val)
+max_index = num_list.index(max_val)
+num_list[min_index] , num_list[max_index] = num_list[max_index], num_list[min_index]
+print(*num_list)

@@ -1,0 +1,5 @@
+numbers = input("введіть числа через пропуск:")
+num_spl = numbers.split()
+num_map = map(int,num_spl)
+num_sum = sum(num_map)
+print(num_sum)
